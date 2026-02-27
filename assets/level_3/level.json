@@ -1,0 +1,29 @@
+{
+    "name": "نترس!",
+    "narrative": "روزهای تاریک و پر از آشوبی رو گذروندیم. هنوزم قراره بگذرونیم. مهم اینه که یادمون باشه تا وقتی با هم و هماهنگ با هم حرکت می‌کنیم، به همه‌چیزغلبه می‌کنیم. پس نترس عزیز من.",
+    "lives": 3,
+    "enemy_speed": 2.0,
+    "layout": [
+        "WWWWWWWWWWWWWWWWW",
+        "W.E.WT..G..EE...W",
+        "WTW.W.W.W.W.W.WWW",
+        "WTWTW.WTW.W.W.W.W",
+        "WTW...W.WT..W..TW",
+        "W.WWWWWWW.WWW.WWW",
+        "W.T.WTE.W..T.E..W",
+        "W.W.W.W.WWW.WWW.W",
+        "WTW.W.WTWT..W.T.W",
+        "W.WTW.W.W.W.W.W.W",
+        "W.W...WAWB....W.W",
+        "WWWWWWWWWWWWWWWWW"
+    ],
+    "legend": {
+        "W": "wall",
+        "G": "goal",
+        "A": "player_a",
+        "B": "player_b",
+        "E": "enemy",
+        "T": "trap",
+        ".": "floor"
+    }
+}

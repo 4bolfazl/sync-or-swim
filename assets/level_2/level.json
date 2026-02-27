@@ -1,0 +1,29 @@
+{
+    "name": "شوالیه‌ی تو",
+    "narrative": "اون روز بود که وظیفه‌ی سنگین ولی دلنشینی رو ازت خواستم. ماموریت گرفتم که شوالیه و تاج‌گذارت باشم. چه خوش ماموریتی...",
+    "lives": 3,
+    "enemy_speed": 2.0,
+    "layout": [
+        "WWWWWWWWWWWWWWWWW",
+        "W.......G.......W",
+        "W.W.W.WWWWW.WEW.W",
+        "W.WEW.W.W.WWWWW.W",
+        "WT..W..TW...W..TW",
+        "W.WWW.WWWWW.W.WWW",
+        "W..T....WT......W",
+        "WWW.WWW.W.WWWWW.W",
+        "WT..W.T.W....T..W",
+        "W.W.W.W.WWW.W.WWW",
+        "W.....WAWB......W",
+        "WWWWWWWWWWWWWWWWW"
+    ],
+    "legend": {
+        "W": "wall",
+        "G": "goal",
+        "A": "player_a",
+        "B": "player_b",
+        "E": "enemy",
+        "T": "trap",
+        ".": "floor"
+    }
+}

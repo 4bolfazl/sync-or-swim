@@ -1,0 +1,36 @@
+{
+    "name": "قدم اول",
+    "narrative": "مرسی که نجاتم دادی. ازت ممنونم که با تمام سرسختی و ترس‌های من، به غرورت غلبه کردی و قدم اول رو برداشتی. تو همه‌چیز منی و من این همه‌چیز رو مدیون خود تو شدم :)",
+    "lives": 3,
+    "enemy_speed": 2.0,
+    "layout": [
+        "WWWWWWWWWWWWWWWWW",
+        "W.......G.......W",
+        "W.WWW.WWW.WWw.WWW",
+        "WWW.W.W.WWWW.WWEW",
+        "W..T....W.......W",
+        "W.WWWWW.W.WWWWW.W",
+        "W.......W....T..W",
+        "WWW.W.W.W.W.W.WWW",
+        "W.......W.......W",
+        "W.WWWWWWWWWWWWW.W",
+        "W......AWB......W",
+        "WWWWWWWWWWWWWWWWW"
+    ],
+    "legend": {
+        "W": "wall",
+        "G": "goal",
+        "A": "player_a",
+        "B": "player_b",
+        "E": "enemy",
+        "T": "trap",
+        ".": "floor"
+    },
+    "player_b_starts_trapped": true,
+    "bubble_messages": [
+        "نه به دوست‌دختر",
+        "فقط ازدواج",
+        "نامحرم!"
+    ],
+    "bubble_interval": 2.0
+}
